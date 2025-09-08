@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "853154325836",
+    "project_id": "hearquitectos-7d507",
+    "storage_bucket": "hearquitectos-7d507.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853154325836:android:64e856f5c039d357f71be9",
+        "android_client_info": {
+          "package_name": "com.hearquitectosapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoYwcGavZ1tACU9eVaxJhqHUQEQTC71rg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
